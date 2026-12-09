@@ -1,153 +1,16 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>PrüfDex — DGUV-V3-Prüfungen mobil dokumentieren</title>
-  <meta name="description" content="PrüfDex: Prüfung ortsveränderlicher elektrischer Betriebsmittel nach DGUV V3 / VDE 0701-0702 — Geräte, Messwerte, Protokolle, Plaketten und Fristen. Mobil, prüffest." />
-  <meta name="theme-color" content="#0B1220" />
-  <meta property="og:title" content="PrüfDex" />
-  <meta property="og:description" content="Prüfen. Protokollieren. Fertig." />
-  <meta property="og:type" content="website" />
-  <style>
-    :root {
-      --bg: #0B1220; --surface: #131C2E; --border: #27334A;
-      --text: #E7ECF3; --muted: #9AA7BD; --blue: #2563EB;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      background: var(--bg); color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.6; -webkit-font-smoothing: antialiased;
-    }
-    .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
-    header { padding: 28px 0; display: flex; align-items: center; gap: 12px; }
-    .logo-img { width: 40px; height: 40px; display: block; }
-    .brand { font-size: 20px; font-weight: 700; letter-spacing: -0.3px; }
-    .hero { padding: 56px 0 48px; text-align: center; }
-    .hero .mark { width: 112px; height: 112px; margin: 0 auto 26px; display: block; }
-    .hero h1 { font-size: clamp(34px, 6vw, 56px); font-weight: 800; letter-spacing: -1px; line-height: 1.1; }
-    .hero .claim { color: var(--blue); font-weight: 700; font-size: clamp(18px, 3vw, 24px); margin-top: 14px; }
-    .hero p { color: var(--muted); font-size: 18px; max-width: 640px; margin: 18px auto 0; }
-    .cta { margin-top: 32px; display: inline-flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
-    .btn { background: var(--blue); color: #fff; text-decoration: none; font-weight: 600; padding: 14px 26px; border-radius: 12px; display: inline-block; transition: transform .08s ease, box-shadow .2s ease; box-shadow: 0 6px 20px rgba(37,99,235,.30); }
-    .btn:hover { transform: translateY(-1px); box-shadow: 0 10px 28px rgba(37,99,235,.42); }
-    .btn.ghost { background: transparent; border: 1px solid var(--border); color: var(--text); box-shadow: none; }
-    .btn .ico { vertical-align: -2px; margin-right: 8px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; padding: 32px 0 16px; }
-    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 22px; }
-    .card h3 { font-size: 17px; margin-bottom: 8px; }
-    .card p { color: var(--muted); font-size: 14px; }
-    .promo { display: flex; flex-direction: row; align-items: center; gap: 16px; }
-    .promo-icon { width: 58px; height: 58px; border-radius: 14px; flex: 0 0 auto; }
-    .promo-body { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; }
-    .promo-body h3, .promo-body p { width: 100%; }
-    .btn-sm { align-self: flex-start; margin-top: 14px; background: var(--blue); color: #fff; text-decoration: none; font-weight: 600; font-size: 14px; padding: 9px 18px; border-radius: 10px; transition: transform .08s ease; }
-    .btn-sm:hover { transform: translateY(-1px); }
-    .section-title { text-align: center; margin-top: 24px; font-size: 22px; font-weight: 800; letter-spacing: -0.3px; }
-    .note { text-align: center; color: var(--muted); font-size: 13px; padding: 8px 0 0; }
-    .legal { color: var(--muted); font-size: 12px; line-height: 1.7; border-top: 1px solid var(--border); padding: 28px 0 48px; margin-top: 16px; }
-    .legal a { color: var(--muted); }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seite umgezogen</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://pruefdex.dexware.app/">
+<meta http-equiv="refresh" content="0; url=https://pruefdex.dexware.app/">
+<script>location.replace("https://pruefdex.dexware.app/");</script>
 </head>
-<body>
-  <div class="wrap">
-    <header>
-      <img class="logo-img" src="logo.png" alt="PrüfDex Logo" />
-      <span class="brand">PrüfDex</span>
-    </header>
-
-    <section class="hero">
-      <img class="mark" src="logo.png" alt="PrüfDex" />
-      <h1>Prüfen. Protokollieren.<br/>Fertig.</h1>
-      <div class="claim">Rechtssicher. Prüffest. In Minuten.</div>
-      <p>
-        PrüfDex begleitet die Prüfung ortsveränderlicher elektrischer Betriebsmittel
-        nach DGUV Vorschrift 3 / VDE 0701-0702 — vom Gerät über die Messwerte bis zum
-        fertigen Protokoll und der Plakette. Mobil, ohne Papierchaos.
-      </p>
-      <div class="cta">
-        <a class="btn" href="#">
-          <svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M3.6 2.3 13.3 12 3.6 21.7c-.3-.2-.5-.6-.5-1V3.3c0-.4.2-.8.5-1Zm11.1 8.3 2.6 1.5-2.6 1.5-2.2-1.5 2.2-1.5Zm-9.8 11 8.3-8.3 2 2-8 4.6c-.8.5-1.7.4-2.3-.3Zm0-19.2c.6-.7 1.5-.8 2.3-.3l8 4.6-2 2-8.3-8.3Z"/></svg>
-          Google Play
-        </a>
-        <a class="btn ghost" href="#features">Mehr erfahren</a>
-      </div>
-    </section>
-
-    <h2 class="section-title">Was die App kann</h2>
-    <section class="grid" id="features">
-      <div class="card">
-        <h3>Geräte &amp; Fristen</h3>
-        <p>Alle Betriebsmittel mit Schutzklasse, Standort und Intervall — Fristen nach Kunde gruppiert.</p>
-      </div>
-      <div class="card">
-        <h3>Geführte Prüfung</h3>
-        <p>Sichtprüfung und Messwerte (Schutzleiter, Isolation, Ableitstrom) mit Grenzwert-Hinweisen.</p>
-      </div>
-      <div class="card">
-        <h3>Protokoll &amp; Plakette</h3>
-        <p>Prüffestes Protokoll als PDF und Plakette mit QR-Code — auf Knopfdruck.</p>
-      </div>
-      <div class="card">
-        <h3>QR-Scan &amp; Historie</h3>
-        <p>Gerät scannen, Prüfhistorie sehen, neue Prüfung starten. Mängel werden klar markiert.</p>
-      </div>
-    </section>
-
-    <h2 class="section-title" style="margin-top:40px;">Mehr von uns</h2>
-    <p class="note">Die Apps unserer Suite für deinen Betrieb.</p>
-    <section class="grid">
-      <div class="card promo">
-        <img class="promo-icon" src="icons/schutzheld.png" alt="SchutzDex" />
-        <div class="promo-body">
-          <h3>SchutzDex</h3>
-          <p>Arbeitsschutz-Unterweisung &amp; Gefährdungsbeurteilung — prüffest.</p>
-          <a class="btn-sm" href="#">Zur App</a>
-        </div>
-      </div>
-      <div class="card promo">
-        <img class="promo-icon" src="icons/craftlog.png" alt="CraftDex" />
-        <div class="promo-body">
-          <h3>CraftDex</h3>
-          <p>Die App für Handwerksbetriebe.</p>
-          <a class="btn-sm" href="#">Zur App</a>
-        </div>
-      </div>
-      <div class="card promo">
-        <img class="promo-icon" src="icons/routelog.png" alt="TourDex" />
-        <div class="promo-body">
-          <h3>TourDex</h3>
-          <p>Fahrten &amp; Routen einfach dokumentieren.</p>
-          <a class="btn-sm" href="#">Zur App</a>
-        </div>
-      </div>
-      <div class="card promo">
-        <img class="promo-icon" src="icons/archio.png" alt="DokuDex" />
-        <div class="promo-body">
-          <h3>DokuDex</h3>
-          <p>Dokumente sicher archivieren.</p>
-          <a class="btn-sm" href="#">Zur App</a>
-        </div>
-      </div>
-      <div class="card promo">
-        <img class="promo-icon" src="icons/baumdex.png" alt="BaumDex" />
-        <div class="promo-body">
-          <h3>BaumDex</h3>
-          <p>Baumkataster &amp; Verkehrssicherung für GaLaBau und Baumpflege.</p>
-          <a class="btn-sm" href="#">Zur App</a>
-        </div>
-      </div>
-    </section>
-
-    <footer class="legal">
-      © <span id="y"></span> PrüfDex. Die App ist ein Dokumentations-Hilfsmittel; die fachgerechte
-      Prüfung und Bewertung obliegt der verantwortlichen Elektrofachkraft.
-      · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a>
-      · <a href="nutzungsbedingungen.html">AGB</a> · <a href="konto-loeschung.html">Konto löschen</a>
-    </footer>
-  </div>
-  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+<body style="font-family:system-ui,sans-serif;max-width:640px;margin:48px auto;padding:0 24px;line-height:1.6">
+<p>Diese Seite ist umgezogen: <a href="https://pruefdex.dexware.app/">https://pruefdex.dexware.app/</a></p>
+<p>This page has moved: <a href="https://pruefdex.dexware.app/">https://pruefdex.dexware.app/</a></p>
 </body>
 </html>
